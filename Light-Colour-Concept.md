@@ -46,12 +46,12 @@ Values are `#AARRGGBB`; alpha `00` is opaque.
 
 | Role | Value |
 |---|---|
-| `md_surface` | `#02f8f9fa` |
+| `md_surface` | `#00f8f9fa` |
 | `md_surface_solid` | `#00f8f9fa` |
 | `md_surface_container_lowest` | `#00ffffff` |
 | `md_surface_container_low` | `#00f2f3f5` |
 | `md_surface_container` | `#00eceef0` |
-| `md_surface_container_high` | `#02e6e8eb` |
+| `md_surface_container_high` | `#00e6e8eb` |
 | `md_surface_container_highest` | `#00dfe2e5` |
 
 ### Overlays
@@ -68,7 +68,7 @@ Values are `#AARRGGBB`; alpha `00` is opaque.
 | Role | Value |
 |---|---|
 | `md_outline` | `#00676a69` |
-| `md_outline_variant` | `#01c4c6ca` |
+| `md_outline_variant` | `#00c4c6ca` |
 | `md_on_surface` | `#001b1c1e` |
 | `md_on_surface_variant` | `#00444746` |
 

@@ -32,12 +32,12 @@ Values are enigma2 `#AARRGGBB`; alpha `00` is opaque.
 
 | Role | Value | Use |
 |---|---|---|
-| `md_surface` | `#02121212` | window and list background |
-| `md_surface_solid` | `#00121212` | surface that must stay fully opaque |
+| `md_surface` | `#00121212` | window and list background |
+| `md_surface_solid` | `#00121212` | same as `md_surface`, kept for existing uses |
 | `md_surface_container_lowest` | `#000e0e0e` | top bars, deepest wells |
 | `md_surface_container_low` | `#001d1d1d` | cards, secondary panels |
 | `md_surface_container` | `#00232323` | default container |
-| `md_surface_container_high` | `#022c2c2c` | selected row, raised container |
+| `md_surface_container_high` | `#002c2c2c` | selected row, raised container |
 | `md_surface_container_highest` | `#00363636` | chips, bars, inactive fills |
 
 ### Overlays
@@ -54,7 +54,7 @@ Values are enigma2 `#AARRGGBB`; alpha `00` is opaque.
 | Role | Value | Use |
 |---|---|---|
 | `md_outline` | `#00919191` | borders, inactive text |
-| `md_outline_variant` | `#01424242` | dividers, separators |
+| `md_outline_variant` | `#00424242` | dividers, separators |
 | `md_on_surface` | `#00e3e3e3` | primary text |
 | `md_on_surface_variant` | `#00c4c4c4` | secondary text |
 
@@ -182,6 +182,7 @@ badges, front-panel icons, photos) are deliberately left alone.
 
 Edit the values in `colors.ymlinc` and the matching hex values listed above, then
 regenerate the artwork (see [Pixmap colours](Pixmap-Colours)).
-Keep the alpha byte of `md_surface` (`02`), `md_surface_container_high`
-(`02`) and `md_outline_variant` (`01`); they were inherited from the earlier
-skin and preserve its blending behaviour.
+The surface, container and outline roles are fully opaque (alpha `00`). Keep them so: with a
+non-zero alpha enigma2 blends every fill pixel by pixel, which is slower, and on the EGL
+backend a rounded widget is drawn with the formula that lets the video plane show through
+its corners. Only the overlay roles are translucent, on purpose.
