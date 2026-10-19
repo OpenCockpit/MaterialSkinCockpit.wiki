@@ -5,9 +5,6 @@ uses is a symbolic *role* (`md_surface`, `md_primary`, ...) defined once in
 `colors.ymlinc` in `src/skin/default/`. Screens never contain hex values and never
 use the old colour names.
 
-A [light variant](Light-Colour-Concept) with the same role names is available
-as an alternative.
-
 ## Principles
 
 1. **Roles, not colours.** A screen says what a colour is *for*
@@ -169,20 +166,4 @@ not defined is not found by enigma2 when the skin is loaded, so the colour
 falls back to white. Look for leftover old names in colour attributes, in the
 Python of `<applet>` blocks (`parseColor("...")`, `gRGB(0x...)`) and in
 `MultiContentEntryText(color=...)`, not only in the XML attributes. Plugin
-skins that look colours up by their old names from the active skin need to use
-the roles.
-
-## Pixmaps
-
-The PNG and SVG artwork is recoloured to these roles by a script. See
-[Pixmap colours](Pixmap-Colours). A few full-colour files (weather, age-rating
-badges, front-panel icons, photos) are deliberately left alone.
-
-## Changing the theme
-
-Edit the values in `colors.ymlinc` and the matching hex values listed above, then
-regenerate the artwork (see [Pixmap colours](Pixmap-Colours)).
-The surface, container and outline roles are fully opaque (alpha `00`). Keep them so: with a
-non-zero alpha enigma2 blends every fill pixel by pixel, which is slower, and on the EGL
-backend a rounded widget is drawn with the formula that lets the video plane show through
-its corners. Only the overlay roles are translucent, on purpose.
+skins that look colours up by their old names from the active skin need to use the roles.
