@@ -141,8 +141,7 @@ dividers, never for text.
 ## Where hex values are still required
 
 enigma2 reads some skin parameters as raw numbers, so a role name cannot be
-used there. They are in `parameters.ymlinc` (`parameters_light.ymlinc` for the
-light theme). If you change a role value, update these too. The role of each
+used there. They are in `parameters.ymlinc`. If you change a role value, update these too. The role of each
 value is recorded in the table below.
 
 | Parameter | Role |
