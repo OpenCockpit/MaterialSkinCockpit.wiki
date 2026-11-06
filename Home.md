@@ -17,6 +17,7 @@ A Material Design 3 skin for Open Enigma2 receivers in a dark theme.
 | Page | Content |
 |---|---|
 | [Colour concept](Colour-Concept) | The dark theme: principles, the palette of colour roles, contrast, rules for new screens, the parameters that still need hex values, and how to change the theme |
+| [Favorites menu](Favorites-Menu) | The MENU key opens your favorites (menu entries, plugins, extensions) and a tile for the whole menu: the keys, the editor, where they are stored, how to switch it off |
 
 ## Sources
 
