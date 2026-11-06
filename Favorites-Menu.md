@@ -5,9 +5,7 @@ menu. A favorite is any entry of the menu tree, a plugin of the plugin list or a
 the extensions menu. The last tile, **Menu**, opens the whole tree as before, so nothing
 is out of reach. A new installation starts with *Timers* and *MovieCockpit*.
 
-The favorites menu is a normal enigma2 menu, drawn by the skin like all others: as the
-grid of icons if *Menu style* (System > User interface) is *Horizontal*, as the list
-otherwise. It asks for the PIN of the main menu if the parental control protects it.
+The favorites menu is a normal enigma2 menu, drawn by the skin like all others.
 
 ## Using it
 
