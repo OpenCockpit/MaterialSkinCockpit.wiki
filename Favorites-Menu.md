@@ -3,7 +3,7 @@
 With this skin the **MENU** key opens a menu of your own favorites instead of the main
 menu. A favorite is any entry of the menu tree, a plugin of the plugin list or an entry of
 the extensions menu. The last tile, **Menu**, opens the whole tree as before, so nothing
-is out of reach. A new installation starts with *Timers* and *MovieCockpit*.
+is out of reach.
 
 The favorites menu is a normal enigma2 menu, drawn by the skin like all others.
 
