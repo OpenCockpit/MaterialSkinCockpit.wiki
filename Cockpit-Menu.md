@@ -1,14 +1,12 @@
 # Cockpit menu
 
-With this skin the **MENU** key opens a menu of your own cockpit items instead of the main
+With this skin the **MENU** key opens a menu of your own favorite cockpit items instead of the main
 menu. A cockpit item is any entry of the menu tree, a plugin of the plugin list or an entry of
-the extensions menu, or a bouquet or a single channel of the TV. The whole tree, the main menu as before, is the first choice of the
-**MENU** key in the cockpit menu, so nothing is out of reach. A new installation starts
-with *Timers* and *MovieCockpit*.
+the extensions menu, or a bouquet or a single DVB or stream channel. The whole tree, the main menu as before, is the first choice of the
+**MENU** key in the cockpit menu, so nothing is out of reach.
 
 The cockpit menu is a normal enigma2 menu, drawn by the skin like all others: as the
-grid of icons (see [Grid menus](Grid-Menus)) if *Menu style* (Menu > Setup > User Interface > Settings) is *Horizontal*, as the list
-otherwise. It asks for the PIN of the main menu if the parental control protects it.
+grid of icons (see [Grid menus](Grid-Menus))
 
 ## Using it
 
