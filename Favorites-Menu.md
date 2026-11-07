@@ -2,6 +2,7 @@
 
 With this skin the **MENU** key opens a menu of your own favorites instead of the main
 menu. A favorite is any entry of the menu tree, a plugin of the plugin list or an entry of
+<<<<<<< HEAD
 the extensions menu. The whole tree, the main menu as before, is the first choice of the
 **MENU** key in the favorites menu, so nothing is out of reach. A new installation starts
 with *Timers* and *MovieCockpit*.
@@ -9,6 +10,12 @@ with *Timers* and *MovieCockpit*.
 The favorites menu is a normal enigma2 menu, drawn by the skin like all others: as the
 grid of icons (see [Grid menus](Grid-Menus)) if *Menu style* (Menu > Setup > User Interface > Settings) is *Horizontal*, as the list
 otherwise. It asks for the PIN of the main menu if the parental control protects it.
+=======
+the extensions menu. The last tile, **Menu**, opens the whole tree as before, so nothing
+is out of reach.
+
+The favorites menu is a normal enigma2 menu, drawn by the skin like all others.
+>>>>>>> d21033f49bbb16fc43967d76a909218a3d4b6b50
 
 ## Using it
 
