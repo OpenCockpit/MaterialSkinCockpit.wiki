@@ -18,8 +18,3 @@ A Material Design 3 skin for Open Enigma2 receivers in a dark theme.
 |---|---|
 | [Colour concept](Colour-Concept) | The dark theme: principles, the palette of colour roles, contrast, rules for new screens, the parameters that still need hex values, and how to change the theme |
 | [Cockpit menu](Cockpit-Menu) | The MENU key opens your cockpit as two grids: media above (TV bouquets and channels), menu and plugins below (menu entries, plugins, extensions); the whole menu and the editors are behind its MENU key: the keys, the two lists, the colour buttons, the cursor, the editors (cockpit, bouquets and channels, buttons), where it is stored, how to switch it off |
-| [Grid menus](Grid-Menus) | The menus as a grid of icons: the setting *Menu style*, the tiles, the keys, the icons |
-
-## Sources
-
-The skin sources are SkinForge YAML: `skin.yml` includes the `*.ymlinc` files of `src/skin/default/`, which `ymlcompile` compiles to the `skin.xml` that Enigma2 loads. See the [SkinForge wiki](https://github.com/OpenCockpit/SkinForge/wiki) for the language and the tools.
