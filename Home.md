@@ -64,7 +64,6 @@ size every time. See [Choice boxes](Choice-Boxes).
 ## What you need
 
 - **OpenViX.** The skin is made for OpenViX only, and for a Full HD (1920 x 1080) screen.
-- **ComponentsCockpit.** This plugin provides the grids and is installed with the skin.
 - **Language.** English, with a German translation of the Cockpit.
 
 ## Good to know
