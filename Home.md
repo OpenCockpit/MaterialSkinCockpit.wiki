@@ -18,4 +18,3 @@ A Material Design 3 skin for Open Enigma2 receivers in a dark theme.
 |---|---|
 | [Colour concept](Colour-Concept) | The dark theme: principles, the palette of colour roles, contrast, rules for new screens, the parameters that still need hex values, and how to change the theme |
 | [Cockpit menu](Cockpit-Menu) | The MENU key opens your cockpit as two grids: media above (TV bouquets and channels), menu and plugins below (menu entries, plugins, extensions); the whole menu and the editors are behind its MENU key: the keys, the two lists, the colour buttons, the cursor, the selectors/editors (cockpit, bouquets and channels, buttons)
-|
