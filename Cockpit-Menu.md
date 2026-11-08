@@ -165,7 +165,7 @@ removed for example, is skipped and comes back when the plugin does.
 
 ## Icons
 
-The tiles of the grid (see [Grid menus](Grid-Menus)) take their icon from `menuicons.ymlinc` by the key of the entry.
+The tiles of the grid take their icon from `menuicons.ymlinc` by the key of the entry.
 A plugin can have a menu icon with its id; the skin has one for `moviecockpit`, `bouquet`
 for the bouquets, `channel` for the channels, and `cockpit` for the menu itself. A plugin without
 one gets the puzzle piece (the menu icon `plugin`), not the question mark of a missing icon.
