@@ -4,7 +4,7 @@ A Material Design 3 skin for Open Enigma2 receivers in a dark theme.
 
 - It is based on the E2-DarkOS skin by DimitarCC.
 - It was completely refactored with Claude Code to use [SkinForge](https://github.com/OpenCockpit/SkinForge)'s hierarchical model: shared screen parts that are included and placed by relative positioning, and colours, fonts and corner radii that are defined once.
-- The skin only supports OpenViX.
+- The main menu (which opens when you press MENU) allows to define shortcuts to bouquets, channel, menu functions, and plugins that are used in daily usage.
 
 ![Screenshot](s1.jpg)
 
