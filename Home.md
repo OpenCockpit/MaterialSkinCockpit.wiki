@@ -76,8 +76,6 @@ size every time. See [Choice boxes](Choice-Boxes).
 | Page | Content |
 |---|---|
 | [Cockpit menu](Cockpit-Menu) | How the Cockpit works: the two lists, the keys, the colour keys, choosing your bouquets, channels, menu entries and plugins, where it is stored, how to switch it off |
-| [Grid menus](Grid-Menus) | The menus as a grid of icons: the setting *Menu style*, the tiles, the keys, the icons |
-| [Choice boxes](Choice-Boxes) | The choice boxes as a window of a fixed size: the size, the layout, the screens |
 | [Colour concept](Colour-Concept) | The dark theme: the colours and their roles, contrast, rules for new screens, and how to change the theme |
 
 ## For developers
