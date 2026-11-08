@@ -55,11 +55,7 @@ between all channels, satellites, providers and favourites.
 **Grid EPG.** A time line with the channel logos at the left, a red marker for the present time,
 and colour keys for TMDB search, adding a timer, EPG search and AutoTimer.
 
-**Menus as icon grids.** With *Menu style* set to *Horizontal*, every menu (not only the
-Cockpit) is a grid of about 100 icons. See [Grid menus](Grid-Menus).
-
-**Choice boxes.** The pop-ups in which you choose one of several answers are windows of the same
-size every time. See [Choice boxes](Choice-Boxes).
+**Menus as icon grids.** Every menu (not only the Cockpit) is a grid of about 100 icons.
 
 ## Pages
 
