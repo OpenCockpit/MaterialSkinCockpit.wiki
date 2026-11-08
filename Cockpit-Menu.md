@@ -155,18 +155,6 @@ one gets the puzzle piece (the menu icon `plugin`), not the question mark of a m
 The icons are the Material Symbols of the menu (`menu/<name>.svg`, with a
 `<name>_selected.svg`).
 
-## Switching it off
-
-It is always on with this skin; there is no setup entry. To get the main menu on the
-MENU key again, stop enigma2 and add this to `/etc/enigma2/settings`:
-
-```
-config.plugins.materialskincockpit.cockpit_menu=false
-```
-
-The main menu is also opened if the cockpit cannot be opened for any reason, and with
-any other skin.
-
 ## How it works
 
 `src/CockpitMenu.py` replaces `InfoBarMenu.mainMenu` when the plugin starts. The cockpit
