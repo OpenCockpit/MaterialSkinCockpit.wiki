@@ -96,7 +96,7 @@ a menu of the tree are shown in that menu. A change is saved at once.
 The editors are always drawn as lists, also if *Menu style* is *Horizontal*: their menus
 are long.
 
-## Bouquets and channels
+## Bouquets and channels editor
 
 A bouquet of the TV can be a cockpit item as well. Press **TXT** and choose **Bouquet Editor**:
 it lists the bouquets of the TV, marked `[x]` if they are cockpit items and `[   ]` if they are
@@ -120,17 +120,6 @@ with the bouquets, in the order of your cockpit items.
 Opening a channel (OK or a colour key) closes the cockpit menu and zaps to the channel, as the
 channel selection does it: the TV mode, that bouquet, the channel. If the channel is not in the
 bouquet any more, its tile is skipped.
-
-## Menu style
-
-The cockpit menu and all the other menus of the skin are grids, which is the setting *Menu style* =
-*Horizontal* (System > User interface). The skin sets it when you select it, and puts it back to
-what it was when you select another skin. You can still change it in between (for example back to
-*Standard*, the lists); that choice is kept until the skin is deselected.
-
-If you remove the plugin while its skin is selected, the setting is put back when enigma2 is
-restarted or shut down the next time. Do not edit `/etc/enigma2/settings` by hand for this while
-enigma2 is running: it writes the file itself when it ends.
 
 ## What it starts with
 
