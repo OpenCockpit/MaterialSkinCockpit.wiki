@@ -2,8 +2,7 @@
 
 With this skin the **MENU** key opens a menu of your own favorite cockpit items instead of the main
 menu. A cockpit item is any entry of the menu tree, a plugin of the plugin list or an entry of
-the extensions menu, or a bouquet or a single DVB or stream channel. The whole tree, the main menu as before, is the first choice of the
-**MENU** key in the cockpit menu, so nothing is out of reach.
+the extensions menu, or a bouquet or a single DVB or stream channel. The whole tree, the main menu as before, is one key away: **MENU** in the cockpit menu opens it, so nothing is out of reach.
 
 The cockpit menu is a normal enigma2 menu, drawn by the skin like all others: as the
 grid of icons (see [Grid menus](Grid-Menus))
@@ -15,7 +14,8 @@ grid of icons (see [Grid menus](Grid-Menus))
 | **OK** | opens the cockpit item | cockpit editor: adds / removes the selected entry, a menu as well; bouquet editor: adds / removes the selected bouquet; button editor: chooses the cockpit item of the button |
 | **RIGHT** | | cockpit editor: opens the selected menu; bouquet editor: opens the channels of the selected bouquet |
 | **Red, green, yellow, blue** | opens the cockpit item assigned to the button (see below) | cockpit and bouquet editor: **yellow** does the same as OK |
-| **MENU** | opens a choice: **Menu** (the main menu), **Cockpit Editor**, **Bouquet Editor**, **Button Editor** | closes the editor |
+| **MENU** | opens the main menu (the menu tree) | closes the editor |
+| **TXT** (TEXT) | opens a choice: **Cockpit Editor**, **Bouquet Editor**, **Button Editor** | |
 | **CHANNEL UP** / **CHANNEL DOWN** | jumps to the upper list (media) / the lower list (menu and plugins), see below | |
 | **PREVIOUS** / **NEXT** | moves the selected cockpit item up / down | |
 | **EXIT** | closes the cockpit | goes up one level |
@@ -46,9 +46,9 @@ With the list style of the menus (*Menu style* *Standard*), or a skin that does 
 two lists, the cockpit menu is a single list with all the items, the bouquets and channels among them,
 as before.
 
-With no cockpit items the screen is empty; press **MENU** and choose the editor to add some.
+With no cockpit items the screen is empty; press **TXT** and choose the editor to add some.
 With a single cockpit item the screen still waits for you, it does not open that item at
-once, so the choice of the MENU key can always be reached.
+once, so the keys MENU and TXT can always be reached.
 
 ## The cursor
 
@@ -64,7 +64,7 @@ the next item takes its place).
 
 Each of the four colour keys can open one of your cockpit items straight from the cockpit
 menu. The footer shows the name of the cockpit item next to the key; a key without a cockpit item
-shows nothing and does nothing. Press **MENU** and choose **Button Editor**: it has a row
+shows nothing and does nothing. Press **TXT** and choose **Button Editor**: it has a row
 for each key, **OK** on a row shows your cockpit items, and *None* takes the assignment away.
 The assignments are kept in `config.plugins.materialskincockpit.cockpit_buttons`:
 
@@ -72,7 +72,7 @@ The assignments are kept in `config.plugins.materialskincockpit.cockpit_buttons`
 config.plugins.materialskincockpit.cockpit_buttons={"red": "timermenu", "blue": "plugin:moviecockpit"}
 ```
 
-The cockpit items themselves are changed in the cockpit editor (**MENU**, *Cockpit Editor*).
+The cockpit items themselves are changed in the cockpit editor (**TXT**, *Cockpit Editor*).
 If you remove a cockpit item there, the colour keys that opened it are cleared as well, so a
 key never opens an entry that is not a cockpit item any more.
 
@@ -98,7 +98,7 @@ are long.
 
 ## Bouquets and channels
 
-A bouquet of the TV can be a cockpit item as well. Press **MENU** and choose **Bouquet Editor**:
+A bouquet of the TV can be a cockpit item as well. Press **TXT** and choose **Bouquet Editor**:
 it lists the bouquets of the TV, marked `[x]` if they are cockpit items and `[   ]` if they are
 not, and **OK** (or yellow) switches the mark, like in the cockpit editor. The tile of a
 bouquet has the icon `bouquet`, the name of the bouquet, and the description *Channel list*.
@@ -120,6 +120,34 @@ with the bouquets, in the order of your cockpit items.
 Opening a channel (OK or a colour key) closes the cockpit menu and zaps to the channel, as the
 channel selection does it: the TV mode, that bouquet, the channel. If the channel is not in the
 bouquet any more, its tile is skipped.
+
+## Menu style
+
+The cockpit menu and all the other menus of the skin are grids, which is the setting *Menu style* =
+*Horizontal* (System > User interface). The skin sets it when you select it, and puts it back to
+what it was when you select another skin. You can still change it in between (for example back to
+*Standard*, the lists); that choice is kept until the skin is deselected.
+
+If you remove the plugin while its skin is selected, the setting is put back when enigma2 is
+restarted or shut down the next time. Do not edit `/etc/enigma2/settings` by hand for this while
+enigma2 is running: it writes the file itself when it ends.
+
+## What it starts with
+
+On a box where no cockpit has been set up yet, the cockpit menu fills itself once, the
+first time it is opened:
+
+* the **first list** (the channels) gets up to **7 bouquets** of the TV, in the order of the
+  channel selection (with *Multi bouquet* off, the one favourites bouquet);
+* the **second list** gets up to **7 plugins that you have installed**, in the order of the
+  plugin list. These are the plugins whose package is in enigma2's *User installed plugins*
+  (the list of the plugin browser, yellow key): not the ones that come with the image, and
+  not what an installed plugin depends on.
+
+Looking up the installed packages takes a moment, so the first opening of the cockpit menu can be a
+little slower. After that the cockpit is yours: change it in the editors, and nothing is added
+or removed on its own (a plugin that you install later is not added). A cockpit that you have
+emptied stays empty.
 
 ## Where the cockpit items are stored
 
