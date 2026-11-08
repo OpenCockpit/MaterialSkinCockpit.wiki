@@ -61,11 +61,6 @@ Cockpit) is a grid of about 100 icons. See [Grid menus](Grid-Menus).
 **Choice boxes.** The pop-ups in which you choose one of several answers are windows of the same
 size every time. See [Choice boxes](Choice-Boxes).
 
-## Good to know
-
-- A plugin that the skin has no screen for shows the default look.
-- Choice boxes are all the same size: a short list leaves empty space in the window.
-
 ## Pages
 
 | Page | Content |
