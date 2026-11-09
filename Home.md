@@ -77,5 +77,5 @@ and colour keys for TMDB search, adding a timer, EPG search and AutoTimer.
 - The skin sources are SkinForge YAML: `skin.yml` includes the `*.ymlinc` files of
   `src/skin/default/`, which `ymlcompile` compiles to the `skin.xml` that Enigma2 loads. See the
   [SkinForge wiki](https://github.com/OpenCockpit/SkinForge/wiki) for the language and the tools.
-- The text is set in Roboto, the menu icons are [Material Symbols](https://fonts.google.com/icons)
+- The skin implements Google's material style 3 with menu icons from [Material Symbols](https://fonts.google.com/icons)
   (Apache 2.0).
