@@ -39,10 +39,14 @@ colour keys open. The **whole normal menu is still there**, as the first choice 
 MENU key. The Cockpit remembers where you were, so it opens on the same tile next time. More in
 [Cockpit menu](Cockpit-Menu).
 
-If you prefer the classic list, set *Menu style* to *Standard* (Menu > Setup > User Interface >
-Settings): the Cockpit and all menus are then plain lists.
+## The original Main Menu
+When you press **MENU** on the Cockpit screen you get the the original Main menu in grid style.
 
-## The screens you use every day
+![The Main menu: the original mainmenu screen](s4.jpg)
+
+![The Settings menu: the original mainmenu settings screen](s5.jpg)
+
+## Screens you use every day
 
 ![The channel list: logos, what is on now and a side panel](s2.jpg)
 
