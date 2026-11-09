@@ -65,11 +65,6 @@ Each of the four colour keys can open one of your cockpit items straight from th
 menu. The footer shows the name of the cockpit item next to the key; a key without a cockpit item
 shows nothing and does nothing. Press **TXT** and choose **Button Editor**: it has a row
 for each key, **OK** on a row shows your cockpit items, and *None* takes the assignment away.
-The assignments are kept in `config.plugins.materialskincockpit.cockpit_buttons`:
-
-```
-config.plugins.materialskincockpit.cockpit_buttons={"red": "timermenu", "blue": "plugin:moviecockpit"}
-```
 
 The cockpit items themselves are changed in the cockpit editor (**TXT**, *Cockpit Editor*).
 If you remove a cockpit item there, the colour keys that opened it are cleared as well, so a
@@ -136,31 +131,6 @@ Looking up the installed packages takes a moment, so the first opening of the co
 little slower. After that the cockpit is yours: change it in the editors, and nothing is added
 or removed on its own (a plugin that you install later is not added). A cockpit that you have
 emptied stays empty.
-
-## Where the cockpit items are stored
-
-In `config.plugins.materialskincockpit.cockpit` of `/etc/enigma2/settings`, a list in
-the order of the menu:
-
-```
-config.plugins.materialskincockpit.cockpit=["timermenu", "plugin:moviecockpit"]
-```
-
-The cursor position of the cockpit menu is in `config.plugins.materialskincockpit.cockpit_last`,
-the path of the cockpit that it was on (for example `cockpit_last=plugin:moviecockpit`).
-
-| Entry | Meaning |
-|---|---|
-| `timermenu`, `setup/system/skin_setup` | the keys of `menu.xml`, from the main menu down |
-| `setup/my_plugin` | a plugin that adds `my_plugin` to the menu `setup` |
-| `plugin:<id>` | a plugin of the plugin list |
-| `extension:<id>` | a plugin of the extensions menu |
-| `bouquet:<service reference>` | a bouquet of the TV, for example `bouquet:1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet` |
-| `service:<bouquet reference> >> <service reference>` | a channel in a bouquet of the TV, for example `service:1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet >> 1:0:19:283D:3FB:1:C00000:0:0:0:` |
-
-The `<id>` is the name of the plugin in lower case, with `_` for the blanks
-(*MovieCockpit* is `moviecockpit`). A cockpit item that is not there, a plugin that was
-removed for example, is skipped and comes back when the plugin does.
 
 ## Icons
 
