@@ -131,30 +131,3 @@ Looking up the installed packages takes a moment, so the first opening of the co
 little slower. After that the cockpit is yours: change it in the editors, and nothing is added
 or removed on its own (a plugin that you install later is not added). A cockpit that you have
 emptied stays empty.
-
-## Icons
-
-The tiles of the grid take their icon from `menuicons.ymlinc` by the key of the entry.
-A plugin can have a menu icon with its id; the skin has one for `moviecockpit`, `bouquet`
-for the bouquets, `channel` for the channels, and `cockpit` for the menu itself. A plugin without
-one gets the puzzle piece (the menu icon `plugin`), not the question mark of a missing icon.
-The icons are the Material Symbols of the menu (`menu/<name>.svg`, with a
-`<name>_selected.svg`).
-
-## How it works
-
-`src/CockpitMenu.py` replaces `InfoBarMenu.mainMenu` when the plugin starts. The cockpit
-menu and the editor are `Screens.Menu.Menu`, and the entries are made by the same
-`Menu.addItem` and `Menu.addMenu` as in every menu, so the conditions of `menu.xml`
-(`requires`, `conditional`, the setup level), the translations, the icons and the
-actions are the same ones. See `docs/skin-structure.md` in the sources.
-
-The two lists are two sources of the screen `MenuHorizontal_cockpit` of the skin
-(`screenpart_CockpitGridBody.ymlinc`), each in its own grid on its own panel (the colour
-`md_surface_container`). The cursor is in one list at a time: that list has the selection
-and the keyboard focus, and the other has neither.
-
-A bouquet or a channel cannot be opened from inside the menu: the channel selection and the
-zap belong to the infobar. So choosing one closes the cockpit menu with a result, and the
-infobar, which opened the menu, opens the channel selection on the bouquet or zaps to the
-channel after the menu has closed.
