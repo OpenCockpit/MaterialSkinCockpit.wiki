@@ -39,10 +39,14 @@ colour keys open. The **whole normal menu is still there**, as the first choice 
 MENU key. The Cockpit remembers where you were, so it opens on the same tile next time. More in
 [Cockpit menu](Cockpit-Menu).
 
-If you prefer the classic list, set *Menu style* to *Standard* (Menu > Setup > User Interface >
-Settings): the Cockpit and all menus are then plain lists.
+## The original Main Menu
+When you press **MENU** on the Cockpit screen you get the the original Main menu in grid style.
 
-## The screens you use every day
+![The Main menu: the original mainmenu screen](s4.jpg)
+
+![The Settings menu: the original mainmenu settings screen](s5.jpg)
+
+## Screens you use every day
 
 ![The channel list: logos, what is on now and a side panel](s2.jpg)
 
@@ -55,21 +59,7 @@ between all channels, satellites, providers and favourites.
 **Grid EPG.** A time line with the channel logos at the left, a red marker for the present time,
 and colour keys for TMDB search, adding a timer, EPG search and AutoTimer.
 
-**Menus as icon grids.** With *Menu style* set to *Horizontal*, every menu (not only the
-Cockpit) is a grid of about 100 icons. See [Grid menus](Grid-Menus).
-
-**Choice boxes.** The pop-ups in which you choose one of several answers are windows of the same
-size every time. See [Choice boxes](Choice-Boxes).
-
-## What you need
-
-- **OpenViX.** The skin is made for OpenViX only, and for a Full HD (1920 x 1080) screen.
-- **Language.** English, with a German translation of the Cockpit.
-
-## Good to know
-
-- A plugin that the skin has no screen for shows the default look.
-- Choice boxes are all the same size: a short list leaves empty space in the window.
+**Menus as icon grids.** Every menu (not only the Cockpit) is a grid of about 100 icons.
 
 ## Pages
 
