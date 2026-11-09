@@ -4,8 +4,7 @@ With this skin the **MENU** key opens a menu of your own favorite cockpit items 
 menu. A cockpit item is any entry of the menu tree, a plugin of the plugin list or an entry of
 the extensions menu, or a bouquet or a single DVB or stream channel. The whole tree, the main menu as before, is one key away: **MENU** in the cockpit menu opens it, so nothing is out of reach.
 
-The cockpit menu is a normal enigma2 menu, drawn by the skin like all others: as the
-grid of icons (see [Grid menus](Grid-Menus))
+The cockpit menu is a normal enigma2 menu, drawn by the skin like all others.
 
 ## Using it
 
