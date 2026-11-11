@@ -54,6 +54,13 @@ When you press **MENU** on the Cockpit screen you get the the original Main menu
 with a preview picture, the description and the next programmes. Four colour keys switch
 between all channels, satellites, providers and favourites.
 
+![The channel selection as a carousel: genres above, the channels as tiles](s6.jpg)
+
+**Channel selection, carousel.** The channels are tiles in a row, with a row of genres above
+them that you can filter by, and the description of the selected channel below. It remembers the
+genre and the channel of every bouquet. This is a prototype that is off by default, see
+[Channel selection](Channel-Selection).
+
 ![The grid EPG: a time line with a marker for now](s3.jpg)
 
 **Grid EPG.** A time line with the channel logos at the left, a red marker for the present time,
@@ -65,6 +72,7 @@ and colour keys for TMDB search, adding a timer, EPG search and AutoTimer.
 
 | Page | Content |
 |---|---|
+| [Channel selection](Channel-Selection) | The carousel channel selection: the genres, the tiles, the keys, how it remembers the last genre and channel, how to switch it on |
 | [Cockpit menu](Cockpit-Menu) | How the Cockpit works: the two lists, the keys, the colour keys, choosing your bouquets, channels, menu entries and plugins, where it is stored, how to switch it off |
 | [Colour concept](Colour-Concept) | The dark theme: the colours and their roles, contrast, rules for new screens, and how to change the theme |
 
