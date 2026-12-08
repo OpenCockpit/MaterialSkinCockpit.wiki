@@ -71,7 +71,7 @@ in `/etc/enigma2/settings` while enigma2 is stopped. There is no setup screen fo
 
 ## For developers
 
-- The skin part is `screenpart_ChannelSelectionCarouselBody.ymlinc` in `src/skin/default/`: the
+- The skin part is `screenpart_ChannelSelectionCarouselBody.zmlinc` in `src/skin/default/`: the
   widgets `genrelist` and `list`, the chevrons and the event block. The tile is the `template` of
   the `list` widget, a Python dictionary like the one of the `TemplatedMultiContent` converter.
 - `PyServiceList.py` has the list (`PyServiceList`), the genre list (`PyGenreBar`), the genre filter
