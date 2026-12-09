@@ -7,7 +7,7 @@ which screen a new menu entry or plugin will use.
 How to read it:
 
 * A name in `code` is the name of a skin screen (`screen_<Name>.zmlinc` in the sources). An entry without a
-  name is drawn by the screen of the entry above it or has no screen of its own in the skin.
+  name is drawn by the screen of the entry above it (a menu entry that is not a screen, such as a Restart, has none).
 * **`Setup`** is the generic settings screen, a list of settings with the colour-key footer. Every entry that
   opens a *setup* (Settings, Customize, Playback, ...) uses it, and so do the screens built on it: Time,
   Recording, Timeshift, Factory Reset, Password, MultiBoot Image Selector, Material skin setup, ...
@@ -94,14 +94,11 @@ How to read it:
   * Cron Timers `CronTimers`
   * Power Timers `PowerTimerEditList`
 * **Information**
-  * About `About`, then `AboutOE`
-  * Devices `Devices`
-  * Memory `SystemMemoryInfo`
-  * System Swaps
+  * About, Devices, Memory, System Swaps, BoxInfo `AboutOE` (the screens built on enigma2's AboutBase all
+    ask for `AboutOE`, which is drawn like `About`)
   * Network `SystemNetworkInfo`
   * Service `ServiceInfo`
   * Streaming Clients `StreamingClientsInfo`
-  * BoxInfo
 * Media player `MediaPlayer` *(plugin)*
 * DVD player `DVDPlayer` *(plugin)*
 * VCR Scart: switches, no screen
