@@ -73,6 +73,7 @@ and colour keys for TMDB search, adding a timer, EPG search and AutoTimer.
 |---|---|
 | [Cockpit menu](Cockpit-Menu) | How the Cockpit works: the two lists, the keys, the colour keys, choosing your bouquets, channels, menu entries and plugins, where it is stored, how to switch it off |
 | [Channel selection](Channel-Selection) | The carousel channel selection: the genres, the tiles, the keys, how it remembers the last genre and channel, how to switch it on |
+| [Menu tree](Menu-Tree) | All screens of the skin in a tree: the menus, the screens of watching TV, the plugins, the wizards and the dialogs, with the name of the skin screen that draws each |
 | [Colour concept](Colour-Concept) | The dark theme: the colours and their roles, contrast, rules for new screens, and how to change the theme |
 
 ## For developers
