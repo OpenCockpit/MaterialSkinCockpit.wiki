@@ -82,8 +82,8 @@ and colour keys for TMDB search, adding a timer, EPG search and AutoTimer.
   [SkinMosaic](https://github.com/OpenCockpit/SkinMosaic)'s hierarchical model: shared screen parts
   that are included and placed by relative positioning, and colours, fonts and corner radii that are
   defined once.
-- The skin sources are SkinMosaic ZAML: `skin.zml` includes the `*.zmlinc` files of
-  `src/skin/default/`, which `zmlcompile` compiles to the `skin.xml` that Enigma2 loads. See the
+- The skin sources are written in Mosaic, the language of SkinMosaic: `skin.yml` includes the `*.yml` files of
+  `src/skin/default/`, which `ymlcompile` compiles to the `skin.xml` that Enigma2 loads. See the
   [SkinMosaic wiki](https://github.com/OpenCockpit/SkinMosaic/wiki) for the language and the tools.
 - The skin implements Google's material style 3 with menu icons from [Material Symbols](https://fonts.google.com/icons)
   (Apache 2.0).

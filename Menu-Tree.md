@@ -6,7 +6,7 @@ which screen a new menu entry or plugin will use.
 
 How to read it:
 
-* A name in `code` is the name of a skin screen (`screen_<Name>.zmlinc` in the sources). An entry without a
+* A name in `code` is the name of a skin screen (`screen_<Name>.yml` in the sources). An entry without a
   name is drawn by the screen of the entry above it (a menu entry that is not a screen, such as a Restart, has none).
 * **`Setup`** is the generic settings screen, a list of settings with the colour-key footer. Every entry that
   opens a *setup* (Settings, Customize, Playback, ...) uses it, and so do the screens built on it: Time,

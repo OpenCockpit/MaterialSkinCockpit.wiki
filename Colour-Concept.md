@@ -2,7 +2,7 @@
 
 The skin uses a **Material Design 3 dark** colour scheme. Every colour a screen
 uses is a symbolic *role* (`md_surface`, `md_primary`, ...) defined once in
-`colors.zmlinc` in `src/skin/default/`. Screens never contain hex values and never
+`colors.yml` in `src/skin/default/`. Screens never contain hex values and never
 use the old colour names.
 
 ## Principles
@@ -133,7 +133,7 @@ dividers, never for text.
 - Use only `md_*` names in colour attributes (`backgroundColor`,
   `foregroundColor`, `borderColor`, `foregroundColors`, ...).
 - Do not write hex values in screens. If a role is missing, add it to
-  `colors.zmlinc` with a name that says what it is for.
+  `colors.yml` with a name that says what it is for.
 - Choose by role, not by looks: a title is `md_primary`, not "the blue one".
 - Do not use `md_error`, `md_warning` or `md_success` for decoration.
 - Raise emphasis with a lighter surface step, not a new colour.
