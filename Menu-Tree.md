@@ -14,7 +14,7 @@ How to read it:
 * A menu is drawn by `MenuHorizontal` (*Menu style* *Horizontal*, the default of this skin: a grid of tiles)
   or by `Menu` (*Menu style* *Standard*: a list). In the list style the main menu, Setup, System, Scan and
   Information have a variant of their own: `menu_mainmenu`, `menu_setup`, `menu_system`, `menu_scan`,
-  `menu_information`. The Cockpit is `MenuHorizontal_cockpit`; the menu can be sorted by the user (`MenuSort`).
+  `menu_information`. A menu can be sorted by the user (`MenuSort`).
 * *(plugin)* marks an entry that a plugin adds to a menu. It is only there if the plugin is installed and the
   box has the hardware for it.
 

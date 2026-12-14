@@ -1,10 +1,7 @@
 # MaterialSkinCockpit
 
-A modern, dark skin for your OpenViX receiver, with a home screen that you set up for the way
-you watch TV: your favourite bouquets and channels, and the menu entries and plugins that you
-use every day, one key press away.
-
-![The Cockpit: your bouquets and channels above, your menu entries and plugins below](s1.jpg)
+A modern, dark skin for your OpenViX receiver: menus as grids of icons, a channel list with
+logos and previews, and one look on every screen.
 
 ## What it looks like
 
@@ -17,34 +14,15 @@ use every day, one key press away.
   the EPG, the movie list and player, timers, AutoTimer, EPG import, softcam info, TMDB and many
   plugins. A plugin screen does not look like a separate program.
 
-## The Cockpit: your own home screen
+## The menus
 
-When you press **MENU** you get the Cockpit instead of the long main menu. It is two grids of
-icons:
+**MENU** opens the main menu as a grid of icons, and every menu below it is a grid as well. The
+skin brings the icons for the entries. It sets *Menu style* to *Horizontal* when you select it, and
+puts your own setting back when you select another skin.
 
-- **Media, on top:** the TV bouquets and the single channels that you picked.
-- **Menu and plugins, below:** the menu entries, plugins and extensions that you use most, for
-  example *Timer* or *MovieCockpit*.
+![The main menu as a grid of icons](s4.jpg)
 
-Move with the arrow keys; **CHANNEL UP** and **CHANNEL DOWN** jump between the two grids, and
-the title tells you where you are. **OK** opens the tile: a plugin starts, a bouquet opens the
-channel list on it, a channel is tuned.
-
-The four **colour keys** are shortcuts: each one opens an item of your choice, and the footer
-shows what it will open.
-
-You make it your own with **MENU** inside the Cockpit. There you can choose bouquets and
-channels (open a bouquet to pick single channels), menu entries and plugins, and what the
-colour keys open. The **whole normal menu is still there**, as the first choice of the same
-MENU key. The Cockpit remembers where you were, so it opens on the same tile next time. More in
-[Cockpit menu](Cockpit-Menu).
-
-## The original Main Menu
-When you press **MENU** on the Cockpit screen you get the the original Main menu in grid style.
-
-![The Main menu: the original mainmenu screen](s4.jpg)
-
-![The Settings menu: the original mainmenu settings screen](s5.jpg)
+![The settings menu as a grid of icons](s5.jpg)
 
 ## Screens you use every day
 
@@ -65,13 +43,10 @@ genre and the channel of every bouquet.
 **Grid EPG.** A time line with the channel logos at the left, a red marker for the present time,
 and colour keys for TMDB search, adding a timer, EPG search and AutoTimer.
 
-**Menus as icon grids.** Every menu (not only the Cockpit) is a grid of about 100 icons.
-
 ## Pages
 
 | Page | Content |
 |---|---|
-| [Cockpit menu](Cockpit-Menu) | How the Cockpit works: the two lists, the keys, the colour keys, choosing your bouquets, channels, menu entries and plugins, where it is stored, how to switch it off |
 | [Channel selection](Channel-Selection) | The carousel channel selection: the genres, the tiles, the keys, how it remembers the last genre and channel, how to switch it on |
 | [Menu tree](Menu-Tree) | All screens of the skin in a tree: the menus, the screens of watching TV, the plugins, the wizards and the dialogs, with the name of the skin screen that draws each |
 | [Colour concept](Colour-Concept) | The dark theme: the colours and their roles, contrast, rules for new screens, and how to change the theme |

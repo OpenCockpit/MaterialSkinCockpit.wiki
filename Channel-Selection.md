@@ -1,9 +1,23 @@
 # Channel selection
 
-The channel selection of the skin is a **carousel**: the channels are tiles in a row, and a row of
-**genres** above them says which channels you see.
+The skin has two channel selections: the **classic list**, which is the default, and the
+**carousel**. In the carousel the channels are tiles in a row, and a row of **genres** above them
+says which channels you see. This page is about the carousel.
 
 ![The channel selection: the genres above, the channels as tiles, what is on below](s6.jpg)
+
+## Switching it on
+
+1. Open **MENU** > **System** > **Material skin setup** (it is in the plugin browser as well).
+2. Set **Channel selection** to **Carousel** and save.
+3. Answer **Yes** to restart the GUI. The change applies after a restart.
+
+The setting applies to the channel selection that **UP** / **DOWN**, **OK** and the list key open
+while you watch TV. The radio channel list, picture in picture and the simple mode of enigma2 keep
+their own lists. The carousel needs this skin: with another skin you get that skin's list.
+
+To go back, set **Channel selection** to **Classic list** and restart. This also sets *Channel list
+design* to the one-line design of the skin, if your image has that setting.
 
 ## What you see
 
@@ -56,21 +70,19 @@ It is stored when the channel selection is closed and when you switch to another
 ## Status and limits
 
 The carousel is a **prototype**. It is drawn by the skin from a list in Python
-(`PyServiceList.py`), not by the list of enigma2, and it is **off by default**. To switch it on,
-set
-
-    config.plugins.materialskincockpit.python_servicelist=true
-
-in `/etc/enigma2/settings` while enigma2 is stopped. There is no setup screen for it yet.
+(`PyServiceList.py`), not by the list of enigma2.
 
 - The description under the channels does not scroll: a long text is cut after about six lines.
-- The lists that are not horizontal, for example the radio channel list, are not carousels and
-  show the markers as headings in the list, as before.
 - The next and previous channel of the infobar (channel up and down while watching) go through all
   channels of the bouquet, not only those of the genre.
 
 ## For developers
 
+- The setting is `config.plugins.materialskincockpit.channel_selection` (`classic` or `carousel`),
+  set in `MaterialSkinSetup.py`. `installCarousel` in `PyServiceList.py` gives the channel
+  selection the screen `ChannelSelectionCarousel` and the Python list.
+- `config.plugins.materialskincockpit.python_servicelist` (off by default, no setup entry) uses the
+  Python list for the other service lists as well.
 - The skin part is `screenpart_ChannelSelectionCarouselBody.yml` in `src/skin/default/`: the
   widgets `genrelist` and `list`, the chevrons and the event block. The tile is the `template` of
   the `list` widget, a Python dictionary like the one of the `TemplatedMultiContent` converter.
