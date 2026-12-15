@@ -24,6 +24,8 @@ How to read it:
 
 * **Image Manager** `VIXImageManager` *(plugin: ViX)*
 * **Setup**
+  * **DVB Channels** *(menu of this skin)*: All Channels, Satellites, Providers, LastScanned; each opens the
+    channel list `ChannelSelectionCards` (the long list, in a window of its own)
   * **Audio & Video**
     * Settings `Setup` (the video mode `VideoMode`)
     * Automatic Language `Setup`
@@ -125,7 +127,7 @@ Not in a menu: the keys of the remote open them.
 
 **Channel selection**
 
-* `ChannelSelection`; the carousel `ChannelSelectionCarousel`; radio `ChannelSelectionRadio`; the plain list
+* `ChannelSelection`; the cards `ChannelSelectionCards` (also the long lists of all channels, satellites and providers); radio `ChannelSelectionRadio`; the plain list
   `SimpleChannelSelection`; the bouquets `BouquetSelector`, `SelectBouquet`
 * The menu of a channel `ChannelContextMenu`; the lists of providers and satellites `myChannelSelection`,
   `myProviderSelection`
