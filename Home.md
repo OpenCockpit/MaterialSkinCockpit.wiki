@@ -30,9 +30,8 @@ In **Setup** the first entry is **DVB Channels**: all channels, satellites, prov
 ![The channels as cards over the live picture, with the genres above](s1.jpg)
 
 **Channel list as cards.** The channels are a row of cards over the live picture, with the programme that is on now, its progress and what
-is next. Above them are the genres of the bouquet that you can filter by, and the title and description of the selected programme. The list
-remembers the genre and the channel of every bouquet. The red, green and yellow keys open the long lists of all channels, satellites and
-providers in a window of their own, with the details of the selected channel. This is a setting: you can keep the classic list instead.
+is next. Above them are the bouquets and genres of the bouquet that you can filter by, and the title and description of the selected programme. The list
+remembers the genre and the channel of every bouquet.
 
 ![The list of all channels, with the details of the selected channel](s7.jpg)
 
