@@ -33,8 +33,6 @@ In **Setup** the first entry is **DVB Channels**: all channels, satellites, prov
 is next. Above them are the bouquets and genres of the bouquet that you can filter by, and the title and description of the selected programme. The list
 remembers the genre and the channel of every bouquet.
 
-![The list of all channels, with the details of the selected channel](s7.jpg)
-
 ![The classic channel list: logos, what is on now and a side panel](s2.jpg)
 
 **Classic channel list.** Logos, the programme that is on now with a progress bar, and a side panel with a preview picture, the description
