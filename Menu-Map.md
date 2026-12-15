@@ -81,7 +81,7 @@ flowchart LR
 
 | I want to... | Go to |
 |---|---|
-| look through all channels, satellites or providers | MENU > Setup > DVB Channels |
+| populate bouquets with DVB channels, and select by channels, satellites or providers | MENU > Setup > DVB Channels |
 | see what the last channel scan found | MENU > Setup > DVB Channels > LastScanned |
 | search for channels | MENU > Setup > Tuners & Scanning > Automatic Scan |
 | change the audio or the picture | MENU > Setup > Audio & Video |
