@@ -24,6 +24,7 @@ skin brings the icons for the entries.
 ![The settings menu as a grid of icons](s5.jpg)
 
 In **Setup** the first entry is **DVB Channels**: all channels, satellites, providers and the channels of the last scan, to look through and populate your bouquets.
+Additional selections offer a huge number of setting and tools, too many to list.
 
 ## Screens you use every day
 
