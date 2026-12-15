@@ -16,10 +16,10 @@ or with logos and previews, and one look on every screen.
 
 ## The menus
 
-**MENU** opens the main menu as a row of cards over the picture, and every menu below it is a grid of icons. The
-skin brings the icons for the entries.
-
 ![The main menu as a row of cards](s4.jpg)
+
+**MENU** opens the main menu as a row of cards over the picture, and every menu below itit is a grid of icons. The
+skin brings the icons for the entries.
 
 ![The settings menu as a grid of icons](s5.jpg)
 
