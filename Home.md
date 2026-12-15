@@ -17,15 +17,13 @@ or with logos and previews, and one look on every screen.
 ## The menus
 
 **MENU** opens the main menu as a row of cards over the picture, and every menu below it is a grid of icons. The
-skin brings the icons for the entries. It sets *Menu style* to *Horizontal* when you select it, and
-puts your own setting back when you select another skin.
+skin brings the icons for the entries.
 
 ![The main menu as a row of cards](s4.jpg)
 
 ![The settings menu as a grid of icons](s5.jpg)
 
-In **Setup** the first entry is **DVB Channels**: all channels, satellites, providers and the channels of the last scan, to look through
-once without changing your bouquet.
+In **Setup** the first entry is **DVB Channels**: all channels, satellites, providers and the channels of the last scan, to look through and populate your bouquets.
 
 ## Screens you use every day
 
