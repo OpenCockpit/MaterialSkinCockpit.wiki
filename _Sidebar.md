@@ -6,4 +6,3 @@
   - [Choosing a Channel](Use-Case-Choosing-a-Channel)
   - [Programmes and Recordings](Use-Case-Guide-and-Recording)
   - [Setting Up](Use-Case-Setting-Up)
-- [Menu map](Menu-Map)
