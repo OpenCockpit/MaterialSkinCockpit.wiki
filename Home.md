@@ -6,7 +6,7 @@ or with logos and previews, and one look on every screen.
 ## What it looks like
 
 - **Minimalistic.** Focus on useability without a lot of bells and whistles, essential information without information overflow.
-- **New Channel Selection list.** Featuring a channel carousel with bouquet and genre selection.
+- **New Channel Selection list.** Featuring a channel cards carousel with bouquet and genre selection.
 - **Dark and calm.** Dark grey surfaces, rounded panels, one soft blue for highlights, and the
   Roboto font. Colour is only used where it means something: the four colour-key labels at the
   bottom of a screen, and recording or status marks.
