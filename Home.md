@@ -5,6 +5,8 @@ or with logos and previews, and one look on every screen.
 
 ## What it looks like
 
+- **Minimalistic.** Focus on useability without a lot of bells and whistles, essential information without information overflow.
+- **New Channel Selection list.** Featuring a channel cards carousel with bouquet and genre selection.
 - **Dark and calm.** Dark grey surfaces, rounded panels, one soft blue for highlights, and the
   Roboto font. Colour is only used where it means something: the four colour-key labels at the
   bottom of a screen, and recording or status marks.
@@ -54,6 +56,7 @@ timer, EPG search and AutoTimer.
 |---|---|
 | [Use Cases](Use-Cases) | What you want to do and how you do it: watching TV, choosing a channel, programmes and recordings, setting up |
 | [Menu map](Menu-Map) | A diagram of the menus and of the keys that lead to them, and where to find what |
+<<<<<<< HEAD
 | [Menu tree](Menu-Tree) | All screens of the skin in a tree: the menus, the screens of watching TV, the plugins, the wizards and the dialogs, with the name of the skin screen that draws each |
 
 ## For developers
