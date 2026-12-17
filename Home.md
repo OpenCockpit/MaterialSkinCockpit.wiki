@@ -56,17 +56,4 @@ timer, EPG search and AutoTimer.
 |---|---|
 | [Use Cases](Use-Cases) | What you want to do and how you do it: watching TV, choosing a channel, programmes and recordings, setting up |
 | [Menu map](Menu-Map) | A diagram of the menus and of the keys that lead to them, and where to find what |
-| [Menu tree](Menu-Tree) | All screens of the skin in a tree: the menus, the screens of watching TV, the plugins, the wizards and the dialogs, with the name of the skin screen that draws each |
 | [Colour concept](Colour-Concept) | The dark theme: the colours and their roles, contrast, rules for new screens, and how to change the theme |
-
-## For developers
-
-- The skin is based on the E2-DarkOS skin by DimitarCC. It was refactored with Claude Code to use
-  [SkinMosaic](https://github.com/OpenCockpit/SkinMosaic)'s hierarchical model: shared screen parts
-  that are included and placed by relative positioning, and colours, fonts and corner radii that are
-  defined once.
-- The skin sources are written in Mosaic, the language of SkinMosaic: `skin.yml` includes the `*.yml` files of
-  `src/skin/default/`, which `ymlcompile` compiles to the `skin.xml` that Enigma2 loads. See the
-  [SkinMosaic wiki](https://github.com/OpenCockpit/SkinMosaic/wiki) for the language and the tools.
-- The skin implements Google's material style 3 with menu icons from [Material Symbols](https://fonts.google.com/icons)
-  (Apache 2.0).
