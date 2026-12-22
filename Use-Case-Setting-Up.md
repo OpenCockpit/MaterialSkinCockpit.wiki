@@ -32,6 +32,27 @@ are named in the bottom line.
   [Choosing a Channel](Use-Case-Choosing-a-Channel#look-through-a-list-once).
 - Settings screens show the settings as rows, with the help for the selected setting.
 
+### Color buttons of the main menu
+
+The four color keys of the remote work in the main menu as shortcuts. The bottom line names what each key opens, so you can jump to a menu
+or a plugin from the main menu with one key press instead of walking through the cards.
+
+| Key | Opens by default |
+|---|---|
+| Red | Standby & Restart |
+| Green | JobCockpit |
+| Yellow | The ViX menu (MENU > Setup > ViX) |
+| Blue | Nothing. While the OpenViX setting "Menu sort mode" is *user*, blue keeps its normal job, **Edit menu** |
+
+**Assign the keys.** Press **MENU** in the main menu: the screen *Main menu color buttons* has a line for each key. Press **OK** on a line to see
+the list of everything it can open, or **LEFT** / **RIGHT** to step through it, and **Save** when you are done.
+
+- **What can be assigned:** every entry of the menus (including *DVB Channels* of this skin) and every plugin of the plugin browser, the extensions
+  menu and the ViX menu. In the list an entry shows the menus above it, for example *Plugins > Timeshift*. **Nothing** turns a key off.
+- **The bottom line follows your choice:** its label is the name of what the key opens, and stays empty for a key with nothing assigned.
+- **A plugin that is removed:** its key is kept and shown as *(not available)* in the editor, and opens nothing until the plugin is back.
+- **EXIT** still closes the main menu. The keys only work in the main menu, not in the menus below it, and only while this skin is the active skin.
+
 The [Menu map](Menu-Map) shows all menus in a diagram and where to find what.
 
 The skin sets the OpenViX setting "Menu style" to *Horizontal* while it is active, and puts your old value back when you select another

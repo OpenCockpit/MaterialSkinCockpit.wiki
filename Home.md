@@ -23,6 +23,10 @@ or with logos and previews, and one look on every screen.
 **MENU** opens the main menu as a row of cards over the picture, and every menu below itit is a grid of icons. The
 skin brings the icons for the entries.
 
+**The color buttons of the main menu** open something of your choice with one key press: red, green, yellow and blue each show the name of what
+they open in the bottom line. Out of the box red opens *Standby & Restart*, green JobCockpit and yellow the ViX menu. Press **MENU** in the main
+menu to assign them (see [Setting Up](Use-Case-Setting-Up#color-buttons-of-the-main-menu)).
+
 ![The settings menu as a grid of icons](s5.jpg)
 
 In **Setup** the first entry is **DVB Channels**: all channels, satellites, providers and the channels of the last scan, to look through and populate your bouquets.

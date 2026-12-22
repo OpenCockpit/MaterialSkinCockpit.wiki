@@ -25,7 +25,9 @@ flowchart LR
 ## The menus
 
 **MENU** opens the main menu, a row of cards. **Setup** opens a grid of icons with everything you can set. Press **EXIT** to go back one
-step, and **MENU** to leave the menus.
+step, and **MENU** to leave the menus. In the main menu the four **color buttons** are shortcuts to a menu or plugin of your choice
+(by default red: Standby & Restart, green: JobCockpit, yellow: ViX menu), and **MENU** there opens the screen where you assign them, see
+[Setting Up](Use-Case-Setting-Up#color-buttons-of-the-main-menu).
 
 ```mermaid
 flowchart LR
